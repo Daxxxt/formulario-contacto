@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Formulario de Contacto</title>
+
+<style>
+/* Estilos generales del cuerpo */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Animación de entrada para el formulario */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Estilos del formulario */
+form {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1s ease-in;
+    transition: transform 0.3s ease;
+}
+
+form:hover {
+    transform: translateY(-5px);
+}
+
+/* Estilos del título */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Estilos de las etiquetas */
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: bold;
+}
+
+/* Estilos de los inputs, textarea y select */
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Efectos de foco */
+input:focus, textarea:focus, select:focus {
+    border-color: #007BFF;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Estilos del botón */
+button {
+    background: linear-gradient(135deg, #007BFF 0%, #0056b3 100%);
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #0056b3 0%, #004085 100%);
+    transform: scale(1.05);
+}
+
+/* Estilos de los fieldsets */
+fieldset {
+    border: none;
+    margin-bottom: 15px;
+}
+
+/* Estilos de las leyendas */
+legend {
+    color: #555;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Estilos del grupo de checkboxes */
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-right: 5px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Formulario principal -->
+<form action="#" method="post">
+
+    <!-- Título del formulario -->
+    <h2>Formulario de Contacto</h2>
+
+    <!-- Campo nombre -->
+    <label for="nombre">Nombre</label>
+    <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+
+    <!-- Campo apellido -->
+    <label for="apellido">Apellido</label>
+    <input type="text" id="apellido" name="apellido" placeholder="Ingresa tu apellido" required>
+
+    <!-- Campo email -->
+    <label for="email">Correo Electrónico</label>
+    <input type="email" id="email" name="email" placeholder="ejemplo@gmail.com" required>
+
+    <!-- Campo telefono -->
+    <label for="telefono">Teléfono</label>
+    <input type="tel" id="telefono" name="telefono" placeholder="Número telefónico">
+
+    <!-- Campo dirección -->
+    <label for="direccion">Dirección</label>
+    <input type="text" id="direccion" name="direccion" placeholder="Ingresa tu dirección">
+
+    <!-- Campo fecha -->
+    <label for="fecha">Fecha de Nacimiento</label>
+    <input type="date" id="fecha" name="fecha">
+
+    <!-- Lista desplegable -->
+    <label for="pais">País</label>
+    <select name="pais">
+        <option value="">Selecciona tu país</option>
+        <option>México</option>
+        <option>Colombia</option>
+        <option>Argentina</option>
+        <option>España</option>
+    </select>
+
+    <!-- Género -->
+    <fieldset>
+        <legend>Género</legend>
+        <label><input type="radio" name="genero" value="masculino"> Masculino</label>
+        <label><input type="radio" name="genero" value="femenino"> Femenino</label>
+        <label><input type="radio" name="genero" value="otro"> Otro</label>
+    </fieldset>
+
+    <!-- Intereses -->
+    <fieldset>
+        <legend>Intereses</legend>
+        <div class="checkbox-group">
+            <label><input type="checkbox" name="intereses" value="tecnologia"> Tecnología</label>
+            <label><input type="checkbox" name="intereses" value="deportes"> Deportes</label>
+            <label><input type="checkbox" name="intereses" value="musica"> Música</label>
+            <label><input type="checkbox" name="intereses" value="arte"> Arte</label>
+        </div>
+    </fieldset>
+
+    <!-- Área de mensaje -->
+    <label for="mensaje">Mensaje</label>
+    <textarea name="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+
+    <!-- Botón de envío -->
+    <button type="submit">Enviar Formulario</button>
+
+</form>
+
+</body>
+</html>
